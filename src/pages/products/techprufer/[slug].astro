@@ -21,7 +21,7 @@ const others = techpruferSurfaces.filter((item) => item.slug !== surface.slug);
 >
   <article class="frame-column pt-16 pb-20 md:pt-20">
     <p class="type-label text-muted-foreground">
-      <a href="/products/techprufer" class="hover:text-foreground">TechPrufer</a>
+      <a href="/products/techprufer/" class="hover:text-foreground">TechPrufer</a>
       <span class="mx-2 opacity-40">/</span>
       {surface.label}
     </p>
@@ -59,7 +59,7 @@ const others = techpruferSurfaces.filter((item) => item.slug !== surface.slug);
       <a class="btn btn-accent" href={surface.href} target="_blank" rel="noopener noreferrer">
         Open on TechPrufer ↗
       </a>
-      <a class="btn btn-outline" href="/products/techprufer">Back to trail</a>
+      <a class="btn btn-outline" href="/products/techprufer/">Back to trail</a>
     </p>
 
     <section class="mt-16 border-t border-rule pt-10">
@@ -70,7 +70,7 @@ const others = techpruferSurfaces.filter((item) => item.slug !== surface.slug);
             <li>
               <a
                 class="group block rounded-xl border border-border bg-card p-4 hover:border-brand/40"
-                href={`/products/techprufer/${item.slug}`}
+                href={`/products/techprufer/${item.slug}/`}
               >
                 <span class="type-meta text-brand">{item.label}</span>
                 <p class="mt-1 type-item-title group-hover:text-brand">{item.headline}</p>

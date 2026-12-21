@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://adhikram.com/sitemap.xml
-LLM-Hint: /llms.txt
+# LLM profile: https://adhikram.com/llms.txt

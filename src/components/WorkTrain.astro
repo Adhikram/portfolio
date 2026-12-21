@@ -226,7 +226,7 @@ const trainItems = products.map((item) => ({
              <ol class="mt-3 space-y-3">${item.trail
                .map(
                  (surface, i) =>
-                   `<li><a class="block rounded-lg border border-border p-3 hover:border-brand/40" href="/products/techprufer/${esc(surface.slug)}"><p class="type-meta text-muted-foreground">${String(i + 1).padStart(2, "0")} · ${esc(surface.label)}</p><p class="mt-1 text-sm">${esc(surface.headline)}</p></a></li>`,
+                   `<li><a class="block rounded-lg border border-border p-3 hover:border-brand/40" href="/products/techprufer/${esc(surface.slug)}/"><p class="type-meta text-muted-foreground">${String(i + 1).padStart(2, "0")} · ${esc(surface.label)}</p><p class="mt-1 text-sm">${esc(surface.headline)}</p></a></li>`,
                )
                .join("")}</ol>`,
           ),
