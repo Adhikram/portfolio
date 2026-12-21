@@ -55,7 +55,7 @@ export function buildLlmsTxt(): string {
 
   lines.push("## Products", "");
   lines.push(
-    "Owned products, most recent first: GripGrams (live on Google Play), TechPrufer, Equal Collective. Detail pages live at /products/<id>.",
+    "Owned products, most recent first: GripGrams (live on Google Play and the App Store), TechPrufer, Equal Collective. Detail pages live at /products/<id>.",
   );
   lines.push("");
 
@@ -63,7 +63,7 @@ export function buildLlmsTxt(): string {
     lines.push(`### ${item.name} — ${item.role}`);
     lines.push("");
     lines.push(`${item.period}${item.url ? ` · ${item.url}` : ""}`);
-    lines.push(`Page: https://adhikram.com/products/${item.id}`);
+    lines.push(`Page: https://adhikram.com/products/${item.id}/`);
     lines.push("");
     if (item.id === "techprufer") {
       lines.push(
