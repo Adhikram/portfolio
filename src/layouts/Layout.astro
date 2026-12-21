@@ -25,6 +25,8 @@ const jsonLd = isHome
         {
           "@type": "WebSite",
           name: site.name,
+          // Second choice for Google's site name when it doesn't pick `name`.
+          alternateName: "Adhikram",
           url: Astro.site?.toString() ?? "https://adhikram.com/",
           description,
         },
